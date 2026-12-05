@@ -12,13 +12,13 @@ babel==2.12.1
     # via sphinx
 blockdiag==3.0.0
     # via sphinxcontrib-blockdiag
-certifi==2023.7.22
+certifi==2026.10.18
     # via requests
 charset-normalizer==3.3.1
     # via requests
 click==8.1.6
     # via towncrier
-docutils==0.20.1
+docutils==0.23.1
     # via sphinx
 funcparserlib==1.0.1
     # via blockdiag
